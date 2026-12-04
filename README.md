@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24415833>
-
 # Complex-rotation pairing bounds for a cold-projected bipolaron-phonon effective model and obstructions to microscopic extensions in the two-dimensional Holstein model
+
+Inspect the bounds for a cold-projected bipolaron model and the obstructions to extending them to the microscopic Holstein model.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python replay/replay.py`.
+
 Research record: [Complex-rotation pairing bounds for a cold-projected bipolaron-phonon effective model and obstructions to microscopic extensions in the two-dimensional Holstein model](https://doi.org/10.5281/zenodo.24415833).
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
@@ -139,3 +140,7 @@ AI agents drafted the proofs, the code and the drafts under D. Rens' direction, 
 out the independent reviews of the manuscript and of the certificate program. This preprint has not been peer
 reviewed. It is a companion note to the released full-Gibbs ceilings and records an obstruction, not a
 resolution of it.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
