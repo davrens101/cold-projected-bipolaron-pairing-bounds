@@ -4,10 +4,10 @@ title: 'Complex-rotation pairing bounds for a cold-projected bipolaron-phonon ef
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24415833
-url: https://supermatics.io/research/cold-projected-bipolaron-pairing-bounds
+url: https://doi.org/10.5281/zenodo.24415833
 version: 1.0.0
 date-released: 2026-11-21
 license: CC-BY-4.0
@@ -17,7 +17,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24415835
@@ -28,7 +28,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24414616
@@ -38,7 +38,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24412193
@@ -48,7 +48,7 @@ references:
     authors:
       - family-names: Rens
         given-names: Davis
-        affiliation: SuperMatics Inc.
+        affiliation: SuperMatics (acquired 2026)
         orcid: 'https://orcid.org/0000-0001-5839-5197'
     year: 2026
     doi: 10.5281/zenodo.24380128

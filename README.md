@@ -1,16 +1,16 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/cold-projected-bipolaron-pairing-bounds; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24415833>
 
 # Complex-rotation pairing bounds for a cold-projected bipolaron-phonon effective model and obstructions to microscopic extensions in the two-dimensional Holstein model
-Research record: [Complex-rotation pairing bounds for a cold-projected bipolaron-phonon effective model and obstructions to microscopic extensions in the two-dimensional Holstein model](https://supermatics.io/research/cold-projected-bipolaron-pairing-bounds).
+Research record: [Complex-rotation pairing bounds for a cold-projected bipolaron-phonon effective model and obstructions to microscopic extensions in the two-dimensional Holstein model](https://doi.org/10.5281/zenodo.24415833).
 
-Davis Rens, SuperMatics Inc. ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
 Version 1.0.0.
 
 Paper DOI: <https://doi.org/10.5281/zenodo.24415833>
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24415835>
-Source: <https://github.com/SuperMatics-Inc/cold-projected-bipolaron-pairing-bounds>
+Source: <https://github.com/davrens101/cold-projected-bipolaron-pairing-bounds>
 
 ## What this deposit is
 
